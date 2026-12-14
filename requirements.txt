@@ -1,0 +1,5 @@
+numpy==1.26.4
+scipy==1.13.1
+cupy-cuda12x==13.5.1
+opencv-python-headless==4.11.0.86
+cairocffi==1.7.1
